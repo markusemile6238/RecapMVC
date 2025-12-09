@@ -18,9 +18,22 @@ namespace Cinema_BLL.Services
             _filmRepository = filmRepository;
         }
 
-        public int Create(Film film)
+        public bool Create(Film film)
         {
-            throw new NotImplementedException();
+            try
+            {
+                _filmRepository.Create(film);
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+        }
+
+        public bool Delete(int id)
+        {
+            return _filmRepository.Delete(id);
         }
 
         public bool Exist(int id)

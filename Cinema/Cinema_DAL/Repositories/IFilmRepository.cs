@@ -10,7 +10,7 @@ namespace Cinema_DAL.Repositories
     public interface IFilmRepository
     {
         //Create
-        int Create(Film film);
+        bool Create(Film film);
         
         //Update
         bool Update(int id);

@@ -1,69 +1,57 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Movie_DB\\",
+  "WorkspaceRootPath": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Movie_DB\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|c:\\users\\e.markus\\source\\repos\\mvc\\exo\\recapmvc\\cinema\\front.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\views\\film\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|c:\\users\\e.markus\\source\\repos\\mvc\\exo\\recapmvc\\cinema\\front.pl\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\wwwroot\\css\\indexfilm.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|c:\\users\\e.markus\\source\\repos\\mvc\\exo\\recapmvc\\cinema\\front.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\controllers\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|c:\\users\\e.markus\\source\\repos\\mvc\\exo\\recapmvc\\cinema\\front.pl\\appsettings.work.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\wwwroot\\css\\createfilm.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|c:\\users\\e.markus\\source\\repos\\mvc\\exo\\recapmvc\\cinema\\front.pl\\appsettings.personal.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|c:\\users\\e.markus\\source\\repos\\mvc\\exo\\recapmvc\\cinema\\front.pl\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\views\\film\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_BLL\\Services\\FilmService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2A50246A-7243-476A-B2F8-91B90604BE61}|..\\Cinema_BLL\\Cinema_BLL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\cinema_bll\\services\\filmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2A50246A-7243-476A-B2F8-91B90604BE61}|..\\Cinema_BLL\\Cinema_BLL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\cinema_bll\\repository\\ifilmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{44914B1F-3063-4ECF-B55F-FDC7D4D04052}|..\\Cinema_DAL\\Cinema_DAL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\cinema_dal\\repositories\\ifilmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{44914B1F-3063-4ECF-B55F-FDC7D4D04052}|..\\Cinema_DAL\\Cinema_DAL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\cinema_dal\\services\\filmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\models\\film\\createfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Services\\FilmService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{44914B1F-3063-4ECF-B55F-FDC7D4D04052}|..\\Cinema_DAL\\Cinema_DAL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\cinema_dal\\extension\\dbcommandextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Mappers\\FilmMapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Controllers\\FilmController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\ViewModels\\DisplayFilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Seance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Salle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8E74F233-FEBA-48C2-8B48-64E2B99CF20D}|..\\Front.PL\\Front.PL.csproj|j:\\.net\\rtude de cas\\mvc\\recapmvc\\cinema\\front.pl\\models\\mapper\\mappers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -73,7 +61,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -85,260 +73,222 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\Program.cs",
-              "RelativeDocumentMoniker": "..\\Front.PL\\Program.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\Program.cs",
-              "RelativeToolTip": "..\\Front.PL\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAwAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-09T02:36:14.995Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "appsettings.Work.json",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.Work.json",
-              "RelativeDocumentMoniker": "..\\Front.PL\\appsettings.Work.json",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.Work.json",
-              "RelativeToolTip": "..\\Front.PL\\appsettings.Work.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T02:32:58.645Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.json",
-              "RelativeDocumentMoniker": "..\\Front.PL\\appsettings.json",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.json",
-              "RelativeToolTip": "..\\Front.PL\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T02:32:04.415Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "..\\Front.PL\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\Properties\\launchSettings.json",
-              "RelativeToolTip": "..\\Front.PL\\Properties\\launchSettings.json",
-              "ViewState": "AgIAABoAAAAAAAAAAAAQwDYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T02:29:59.597Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "..\\Front.PL\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.Development.json",
-              "RelativeToolTip": "..\\Front.PL\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T02:29:47.862Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.Personal.json",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.Personal.json",
-              "RelativeDocumentMoniker": "..\\Front.PL\\appsettings.Personal.json",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\RecapMVC\\Cinema\\Front.PL\\appsettings.Personal.json",
-              "RelativeToolTip": "..\\Front.PL\\appsettings.Personal.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-09T02:29:41.367Z",
+              "Title": "IndexFilm.css",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\wwwroot\\css\\IndexFilm.css",
+              "RelativeDocumentMoniker": "..\\Front.PL\\wwwroot\\css\\IndexFilm.css",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\wwwroot\\css\\IndexFilm.css",
+              "RelativeToolTip": "..\\Front.PL\\wwwroot\\css\\IndexFilm.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T07:52:12.899Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "FilmService.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_BLL\\Services\\FilmService.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_BLL\\Services\\FilmService.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_BLL\\Services\\FilmService.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_BLL\\Services\\FilmService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_BLL\\Services\\FilmService.cs",
+              "RelativeDocumentMoniker": "..\\Cinema_BLL\\Services\\FilmService.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_BLL\\Services\\FilmService.cs",
+              "RelativeToolTip": "..\\Cinema_BLL\\Services\\FilmService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T13:27:59.177Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IFilmRepository.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T13:23:46.679Z"
+              "WhenOpened": "2025-12-09T05:29:22.112Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Film.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Film.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_Domain\\Entities\\Film.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Film.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_Domain\\Entities\\Film.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAhwAwAAABFAAAAAAAAAA==",
+              "Title": "IFilmRepository.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
+              "RelativeDocumentMoniker": "..\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
+              "RelativeToolTip": "..\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T11:29:12.46Z"
+              "WhenOpened": "2025-12-09T05:31:27.146Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "IFilmRepository.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_DAL\\Repositories\\IFilmRepository.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
+              "Title": "FilmService.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_DAL\\Services\\FilmService.cs",
+              "RelativeDocumentMoniker": "..\\Cinema_DAL\\Services\\FilmService.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_DAL\\Services\\FilmService.cs",
+              "RelativeToolTip": "..\\Cinema_DAL\\Services\\FilmService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowDAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T12:59:30.255Z"
+              "WhenOpened": "2025-12-09T05:31:50.323Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\appsettings.json",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\appsettings.json",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\appsettings.json",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-08T14:02:19.468Z"
+              "DocumentIndex": 2,
+              "Title": "FilmController.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Controllers\\FilmController.cs",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Controllers\\FilmController.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Controllers\\FilmController.cs",
+              "RelativeToolTip": "..\\Front.PL\\Controllers\\FilmController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:44:43.07Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Mappers.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Views\\Film\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Views\\Film\\Create.cshtml",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Views\\Film\\Create.cshtml",
+              "RelativeToolTip": "..\\Front.PL\\Views\\Film\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T03:38:56.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Views\\Film\\Index.cshtml",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml",
+              "RelativeToolTip": "..\\Front.PL\\Views\\Film\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAApwDgAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T03:39:22.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateFilm.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Models\\Film\\CreateFilm.cs",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Models\\Film\\CreateFilm.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Models\\Film\\CreateFilm.cs",
+              "RelativeToolTip": "..\\Front.PL\\Models\\Film\\CreateFilm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T14:27:59.204Z"
+              "WhenOpened": "2025-12-09T03:31:19.798Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Program.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\Program.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Program.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\Program.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Program.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Program.cs",
+              "RelativeToolTip": "..\\Front.PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T10:33:45.282Z"
+              "WhenOpened": "2025-12-09T04:13:43.603Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\Views\\Film\\Index.cshtml",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CreateFilm.css",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\wwwroot\\css\\CreateFilm.css",
+              "RelativeDocumentMoniker": "..\\Front.PL\\wwwroot\\css\\CreateFilm.css",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\wwwroot\\css\\CreateFilm.css",
+              "RelativeToolTip": "..\\Front.PL\\wwwroot\\css\\CreateFilm.css",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T04:07:40.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "..\\Front.PL\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-08T13:43:41.751Z"
+              "WhenOpened": "2025-12-09T03:46:53.984Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "FilmService.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Services\\FilmService.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_DAL\\Services\\FilmService.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Services\\FilmService.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_DAL\\Services\\FilmService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "IFilmRepository.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs",
+              "RelativeDocumentMoniker": "..\\Cinema_BLL\\Repository\\IFilmRepository.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_BLL\\Repository\\IFilmRepository.cs",
+              "RelativeToolTip": "..\\Cinema_BLL\\Repository\\IFilmRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T13:15:40.737Z"
+              "WhenOpened": "2025-12-09T05:29:47.558Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "FilmMapper.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Mappers\\FilmMapper.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_DAL\\Mappers\\FilmMapper.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_DAL\\Mappers\\FilmMapper.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_DAL\\Mappers\\FilmMapper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Controllers\\HomeController.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\Front.PL\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T15:30:33.352Z"
+              "WhenOpened": "2025-12-09T06:39:40.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Properties\\launchSettings.json",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Properties\\launchSettings.json",
+              "RelativeToolTip": "..\\Front.PL\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T06:47:03.641Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
-              "Title": "FilmController.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Controllers\\FilmController.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\Controllers\\FilmController.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Controllers\\FilmController.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\Controllers\\FilmController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Title": "Mappers.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs",
+              "RelativeDocumentMoniker": "..\\Front.PL\\Models\\Mapper\\Mappers.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\Models\\Mapper\\Mappers.cs",
+              "RelativeToolTip": "..\\Front.PL\\Models\\Mapper\\Mappers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T13:30:14.719Z"
+              "WhenOpened": "2025-12-09T03:49:02.978Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "DisplayFilm.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\ViewModels\\DisplayFilm.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\ViewModels\\DisplayFilm.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\ViewModels\\DisplayFilm.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\ViewModels\\DisplayFilm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "DbCommandExtension.cs",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_DAL\\Extension\\DbCommandExtension.cs",
+              "RelativeDocumentMoniker": "..\\Cinema_DAL\\Extension\\DbCommandExtension.cs",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Cinema_DAL\\Extension\\DbCommandExtension.cs",
+              "RelativeToolTip": "..\\Cinema_DAL\\Extension\\DbCommandExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T13:35:41.358Z"
+              "WhenOpened": "2025-12-09T05:44:24.559Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Front.PL\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Front.PL\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Front.PL\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-09T01:25:26.115Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Seance.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Seance.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_Domain\\Entities\\Seance.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Seance.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_Domain\\Entities\\Seance.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T11:29:35.452Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Salle.cs",
-              "DocumentMoniker": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Salle.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\Cinema\\Cinema_Domain\\Entities\\Salle.cs",
-              "ToolTip": "C:\\Users\\e.markus\\source\\repos\\MVC\\EXO\\Cinema\\Cinema_Domain\\Entities\\Salle.cs",
-              "RelativeToolTip": "..\\..\\..\\Cinema\\Cinema_Domain\\Entities\\Salle.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-08T11:29:26.008Z"
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\Front.PL\\appsettings.json",
+              "ToolTip": "J:\\.net\\rtude de cas\\MVC\\RecapMVC\\Cinema\\Front.PL\\appsettings.json",
+              "RelativeToolTip": "..\\Front.PL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-09T04:19:15.822Z"
             }
           ]
         }

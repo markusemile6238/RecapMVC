@@ -24,6 +24,7 @@ else
     connectionString = builder.Configuration.GetConnectionString("connection.work");
 }
 
+builder.Services.AddSession();
 
     // Add services to the container.
     builder.Services.AddControllersWithViews();
@@ -32,7 +33,8 @@ else
 builder.Services.AddScoped<DbConnection>(sp => new SqlConnection(connectionString));
 builder.Services.AddScoped<Idal.IFilmRepository,Dal.FilmService>();
 builder.Services.AddScoped<Ibll.IFilmRepository,Bll.FilmService>();
-    
+
+
 
 var app = builder.Build();
 

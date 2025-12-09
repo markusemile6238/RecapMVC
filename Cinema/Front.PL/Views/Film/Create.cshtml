@@ -1,0 +1,29 @@
+﻿@model Front.PL.Models.Film.CreateFilm
+@section Styles {
+    <link rel="stylesheet" href="~/css/CreateFilm.css" asp-append-version="true" />
+}
+
+
+<h1 class="my-5">Ajouter un film</h1>
+<form  asp-controller="Film" asp-action="Save" method="post">
+
+    <div class="input-group">
+        <label asp-for="Titre"><span>Titre du film</span>
+        <input required id="Titre" type="text" name="Titre" asp-controller="Film" size="50"/>
+        </label>
+        <span asp-validation-for="Titre"></span>
+   </div>
+   <div class="input-group ">
+        <label asp-for="DateSortie">
+            <span>Date de Sortie :</span>
+            <input required id="DateSortie" type="date" name="DateSortie" asp-controller="Film"/>
+        </label>
+        <span asp-validation-for="DateSortie"></span>
+
+   </div>
+   <div class="button-group">
+       <button class="btn btn-success" type="submit" >Send</button>
+       <button class="btn btn-danger" type="button">Reset</button>
+   </div>
+
+</form>

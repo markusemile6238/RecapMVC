@@ -7,6 +7,19 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Content Remove="wwwroot\css\IndexFilm.css" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\IndexFilm.css">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="wwwroot\css\CreateFilm.css">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Cinema_BLL\Cinema_BLL.csproj" />
   </ItemGroup>
 

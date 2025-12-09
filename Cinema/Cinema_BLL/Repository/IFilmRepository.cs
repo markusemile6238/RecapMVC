@@ -9,9 +9,10 @@ namespace Cinema_BLL.Repository
 {
     public interface IFilmRepository
     {
-        int Create(Film film);
+        bool Create(Film film);
         IEnumerable<Film> GetAll();
         Film GetOneById(int id);
         bool Exist(int id);
+        bool Delete(int id);
     }
 }

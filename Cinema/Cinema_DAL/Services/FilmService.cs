@@ -2,6 +2,8 @@
 using Cinema_Domain.Entities;
 using System.Data.Common;
 using Cinema_DAL.Mappers;
+using System.Data;
+using Cinema_DAL.Extension;
 
 namespace Cinema_DAL.Services
 {
@@ -14,14 +16,40 @@ namespace Cinema_DAL.Services
             _connection = connection;
         }
 
-        public int Create(Film film)
+        public bool Create(Film film)
         {
-            throw new NotImplementedException();
+            _connection.Open();
+            using (DbCommand command = _connection.CreateCommand()) {
+                command.CommandText = "INSERT INTO [Film] (Titre,DateSortie) VALUES (@titre,@date)";
+                Console.WriteLine(film);
+                command.AddParameter("@titre", DbType.String, film.Titre);
+                command.AddParameter("@date",DbType.DateTime, film.DateSortie);
+                try
+                {
+
+                    int rowsAffected = command.ExecuteNonQuery();
+                    return rowsAffected > 0;
+                }catch(Exception ex) {
+                    throw new Exception(ex.Message);
+                }
+            }
         }
 
         public bool Delete(int id)
         {
-            throw new NotImplementedException();
+            _connection.Open();
+            using (DbCommand command = _connection.CreateCommand()) {
+                command.CommandText = "DELETE FROM [Film] WHERE Id = @id";
+                command.AddParameter("@id",DbType.Int32 , id);
+                try
+                {
+                    int rowsAffected = command.ExecuteNonQuery();
+                    return rowsAffected > 0;
+                }catch(Exception ex)
+                {
+                    throw new Exception(ex.Message);
+                }
+            }
         }
 
         public IEnumerable<Film> GetAll()
